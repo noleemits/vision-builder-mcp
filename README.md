@@ -1,5 +1,15 @@
 # @noleemits/vision-builder-mcp
 
+> **This package is retired.** Vision Builder grew into
+> [Vision Builder Control](https://noleemits.com/vision-builder-control/), and the plugin now
+> serves MCP over HTTP from your own site, so there is nothing to install on your computer.
+> Your AI connects to `https://YOUR-SITE/wp-json/nvbc/v1/mcp` and signs in through the browser.
+> Setup steps, the companion plugin [NoLeemits AI Design](https://noleemits.com/ai-design/) and
+> the MCP Registry entries are in **[noleemits/wordpress-mcp](https://github.com/noleemits/wordpress-mcp)**.
+> The [free version](https://noleemits.com/vision-builder-control/free/) runs every audit.
+>
+> The notes below describe the old 1.7.x bridge and are kept for reference.
+
 MCP Server for [Noleemits Vision Builder](https://noleemits.com) - Connect Claude Desktop to your WordPress + Elementor site.
 
 ## What it does
